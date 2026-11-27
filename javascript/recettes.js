@@ -118,7 +118,7 @@ function afficherIngredients(){
         const tdNom = document.createElement("td");
         tdNom.textContent = ing.nom;
 
-        const tdQte = document.creataElement("td");
+        const tdQte = document.createElement("td");
         tdQte.textContent = (qte+" "+ing.unite).trim();
         tr.append(tdNom,tdQte);
         ficheIngredients.appendChild(tr);

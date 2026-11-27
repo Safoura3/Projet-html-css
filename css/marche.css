@@ -226,3 +226,8 @@
   margin: 0 0 4px;
   font-size: 24px;
 }
+@media (max-width: 768px) {
+  .section-marche h2 { font-size: 30px; }
+  .agenda li { gap: 14px; }
+  .agenda-date { flex-basis: 72px; font-size: 18px; }
+}
